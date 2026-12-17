@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 236" width="960" height="236" role="img" aria-labelledby="title">
+  <title id="title">Carp Choi · AI agents and backend engineering</title>
+  <defs>
+    <radialGradient id="water" cx="80%" cy="28%" r="82%">
+      <stop stop-color="#14506a"/><stop offset=".53" stop-color="#102d46"/><stop offset="1" stop-color="#0c182e"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#95d8e9" opacity=".15"/>
+    </pattern>
+    <g id="koi">
+      <g class="tail" fill="#ffc19f">
+        <path d="M38 0Q65 -6 86 -28Q86 -9 69 0Q86 8 89 21Q68 8 38 4Z"/>
+        <path fill="#ff7545" d="M40 0L76 -15L61 0L76 11Z"/>
+      </g>
+      <path fill="#f7dac1" d="M-27 -11Q-19 -34 4 -31L-7 -12M-27 11Q-19 34 4 31L-7 12M13 -9L35 -17L29 -4M13 9L35 17L29 4"/>
+      <path fill="#fff5dc" d="M-56 0C-56 -20 -21 -26 12 -14Q38 -4 58 -4L58 4Q38 4 12 14C-21 26 -56 20 -56 0"/>
+      <path fill="#ff693e" d="M-49 -12Q-39 -21 -21 -20Q-27 -8 -17 -4Q-31 -2 -29 10Q-42 18 -45 8Q-38 0 -49 -12M-8 -3Q4 -5 1 -17L15 -13Q9 -4 21 1Q3 3 6 16L-10 19Q-2 8 -8 -3M32 -7L49 -4L44 5L34 7Z"/>
+      <path fill="#17273a" d="M-16 -16L-8 -18L-5 -10L-13 -6ZM14 9L22 2L30 7L20 11Z"/>
+      <circle cx="-47" cy="-9" r="2.6"/><circle cx="-47" cy="9" r="2.6"/>
+    </g>
+    <clipPath id="bounds"><rect width="960" height="236" rx="18"/></clipPath>
+  </defs>
+  <style>
+    @keyframes swim { 50% { transform: translate(-24px,9px) rotate(-3deg) } }
+    @keyframes flick { 50% { transform: rotate(15deg) } }
+    @keyframes ripple { from { transform:scale(.45); opacity:.6 } to {transform:scale(1.6); opacity:0} }
+    @media (prefers-reduced-motion:no-preference) {
+      .fish {animation:swim 8s ease-in-out infinite}
+      .tail {transform-origin:40px 0;animation:flick 2.4s ease-in-out infinite alternate}
+      .wave {animation:ripple 5s linear infinite}
+    }
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="960" height="236" fill="url(#water)"/>
+    <rect width="960" height="236" fill="url(#dots)"/>
+    <g fill="none" stroke="#7be5e0" stroke-width="1.4" opacity=".35">
+      <g transform="translate(651 131)">
+        <circle r="53" class="wave"/><circle r="53" class="wave" style="animation-delay:-2.5s"/><circle r="96"/>
+      </g>
+      <g transform="translate(877 49)">
+        <circle r="80" class="wave"/><circle r="80" class="wave" style="animation-delay:-2.5s"/><circle r="138"/>
+      </g>
+      <circle cx="809" cy="199" r="6"/><circle cx="825" cy="208" r="3"/><circle cx="716" cy="39" r="4"/>
+    </g>
+    <g transform="translate(744 94) rotate(-25) scale(1.36)"><g class="fish"><use xlink:href="#koi"/></g></g>
+    <g transform="translate(848 157) rotate(155) scale(.79)"><g class="fish" style="animation-delay:-4s"><use xlink:href="#koi"/></g></g>
+    <g font-family="ui-monospace,Menlo,monospace" fill="#75e5d7">
+      <text x="53" y="58" font-size="18" letter-spacing="2">$ whoami</text>
+      <text x="50" y="136" font-size="76" font-family="Helvetica Neue,Arial,sans-serif" font-weight="700" letter-spacing="-3" fill="#f5faff">Carp Choi</text>
+      <text x="53" y="188" font-size="23">AI agents <tspan fill="#ff9368">/</tspan> Backend engineering</text>
+    </g>
+  </g>
+</svg>
